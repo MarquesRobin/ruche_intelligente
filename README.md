@@ -1,4 +1,7 @@
 # Projet : La Ruche Intelligente
+
+> **Dépôt archivé.** Le projet est terminé et ce dépôt ne recevra plus de mises à jour (dernier commit : 2026-12-23).
+
 Ce dépôt centralise l'ensemble des développements logiciels et micrologiciels pour le système de télésurveillance apicole autonome. 
 
 ## Architecture du Répertoire
