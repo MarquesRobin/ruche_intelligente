@@ -1,0 +1,17 @@
+# Fichiers de travail Claude Code (non versionnés)
+CLAUDE.md
+MEMOIRE_VIVE.md
+
+# Verrous LibreOffice
+.~lock.*#
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Journal de bord (personnel)
+documentations/journal_de_bord_robin_marques.pdf
+documentations/journal_de_bord_robin_marques.xlsx
